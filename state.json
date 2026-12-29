@@ -3312,7 +3312,8 @@
   "0x638fd14df3c6676394338046c845571cf83ad661": 1798349326171,
   "0xca520000c207c3def496edeb63f3d7805104d401": 1798474755461,
   "0x4b66dfcb0a042be13245167a7938d10823dda40c": 1798474755461,
-  "0x660df7188f6d5a53297698f9f88f05e5e7be510a": 1798474755461
+  "0x660df7188f6d5a53297698f9f88f05e5e7be510a": 1798474755461,
+  "0xb21dec158f76345e301255c6dfbcc970b9814c51": 1798559975328
  },
  "nc": {
   "https://nftcalendar.io/event/silicon-gardens/": 1793856253974,
@@ -3361,7 +3362,8 @@
   "https://nftcalendar.io/event/underground-apes/": 1796728814523,
   "https://nftcalendar.io/event/red-candle-club/": 1797173911646,
   "https://nftcalendar.io/event/coke-og-frogs-5/": 1797173918990,
-  "https://nftcalendar.io/event/the-lsd-hotel-fr/": 1797782507862
+  "https://nftcalendar.io/event/the-lsd-hotel-fr/": 1797782507862,
+  "https://nftcalendar.io/event/astro-rascals/": 1798559980126
  },
  "started": 1793856249975,
  "dattWarmed": true,
